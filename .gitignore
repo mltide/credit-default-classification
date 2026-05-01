@@ -1,0 +1,58 @@
+# Data files and datasets
+data/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.pq
+*.feather
+*.h5
+*.hdf5
+
+# Model artifacts and checkpoints
+checkpoints/
+models/
+artifacts/
+*.ckpt
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.joblib
+*.model
+*.cbm
+*.onnx
+*.bin
+
+# Experiment tracking
+mlruns/
+wandb/
+catboost_info/
+lightning_logs/
+runs/
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
